@@ -3,8 +3,8 @@ const app = express()
 const port = 5000;
 import cors from 'cors';
 import connectDB from './db_connection.js';
-import User from '../backend/Routes/user.js'
-import AdminRoute from '../backend/Routes/admin.js';
+import User from './Routes/user.js'
+import AdminRoute from './Routes/admin.js';
 connectDB();
 app.use(cors());
 app.use(express.json());
